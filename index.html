@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#1E252B]">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                container: {
+                    center: true,
+                    padding: "20px"
+                },
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="flex items-center justify-between py-[26px] px-[105px]">
+                <img class="w-[140px] h-[38px]" src="./images/header-logo.png" alt="header_logo">
+                <nav>
+                    <ul class="flex gap-x-[32px]">
+                        <li><a class="text-[#FFFFFF8C] font-medium text-[16px] leading-[24px]"
+                                href="./index.html">Home</a></li>
+                        <li><a class="text-[#FFFFFF8C] font-medium text-[16px] leading-[24px]" href="">Categories <i
+                                    class="fa-solid fa-angle-down"></i></a></li>
+                        <li><a class="text-[#FFFFFF8C] font-medium text-[16px] leading-[24px]" href="">My
+                                Collections</a></li>
+                        <li><a class="text-[#FFFFFF8C] font-medium text-[16px] leading-[24px]" href="">Blog</a></li>
+                    </ul>
+                </nav>
+                <ul class="flex items-center gap-x-[40px]">
+                    <li><button
+                            class="font-semibold text-[16px] leading-[24px] text-left text-[#ffffffc7]">Login</button>
+                    </li>
+                    <li><button
+                            class="w-[118px] py-[12px] rounded-[8px] font-semibold text-[16px] leading-[24px] bg-[#ff6e30] text-[#fDf5ff]">Sign
+                            Up</button></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="mt-[104px]">
+            <div class="container flex  justify-center justify-between items-center">
+                <div class="w-[600px] ml-[120px]">
+                    <h1 class="font-medium text-[50px] leading-[70px] mb-[30px] text-[#ffffffe5]">Awesome tools for
+                        Designer & Developer.</h1>
+                    <p class="font-normal text-[18px] leading-[30px] mb-[60px] text-[#ffffff8c]">Antool is a web
+                        collection of
+                        information on paid or free Design and Development tools</p>
+                    <form action="https://echo.htmlacademy.ru/courses">
+                        <input
+                            class="w-[479.66px] px-[18.06px] rounded-[15px] py-[20px] bg-gradient-to-r from-[#283036] to-[#283036] text-[#fff]"
+                            placeholder="find more than 430+ tools..." type="text"> <button
+                            class="w-[118px] py-[12px] rounded-[8px] font-semibold text-[16px] leading-[24px] bg-[#ff6e30] text-[#fDf5ff]">Search</button>
+                    </form>
+                </div>
+                <img class="" src="./images/section-1__images.png" alt="">
+
+            </div>
+            <div class="container mt-[50px]">
+                <ul class="flex gap-x-[49px] ml-[125px]">
+                    <li>
+                        <a class="text-[#ffffffc7] text-[34px]" href="https://www.facebook.com/"><i
+                                class="fa-brands fa-facebook"></i></a>
+                    </li>
+
+                    <li>
+                        <a class="text-[#ffffffc7] text-[34px]"
+                            href="https://www.instagram.com/coddycamp_it_akademiya/"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </li>
+
+                    <li>
+                        <a class="text-[#ffffffc7] text-[34px]" href="https://x.com/i/flow/login"><i
+                                class="fa-brands fa-twitter"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="flex flex-col items-center">
+                    <h1 class="font-medium text-[48px] leading-[62.4px] mb-[25px] text-[#ffffffe5]">Most Popular Tools
+                    </h1>
+                    <div class="w-[427px]">
+                        <p class="font-medium text-[18px] leading-[30px] text-center text-[#ffffff8c]">Tools for the
+                            best Designers and Developers
+                            most popularly used in the world</p>
+                    </div>
+                </div>
+
+                <div class="mt-[90px]">
+                    <ul class="flex  ml-[108px] gap-x-[25px]">
+                        <li class="w-[392px] py-[294px] pt-[34px] pb-[40px] px-[33px] rounded-[15px] hover:mb-[20px] hover:bg-[#ffffff14] group">
+                            <div class="flex">
+                                <i class="fa-brands fa-figma text-[42.67px] mr-[40.67px] text-[#ffffffc7]"></i>
+                                <div class="">
+                                <h3 class="font-medium text-[24px] leading-[36px] text-[#ffffffc7]">FIGMA</h3>
+                                <p class="font-normal text-[18px] leading-[27px] text-[#ffa5378c]">Free</p>
+                            </div>
+                            </div>
+                            <p class="font-normal text-[16px] leading-[30px] mt-[30px] text-[#ffffff8c]">Lorem ipsum dolor sit
+                                amet, consectetur adipiscing elit.</p>
+                                <div class="mt-[30px]">
+                                    <i class="fa-solid fa-heart text-[25.67px] group-hover:text-[#fd3b41] mr-[9px] text-[#ffffff61]"></i>
+                                    <i class="fa-solid fa-folder text-[25.67px] text-[#ffffff61]"></i>
+                                    <button class="w-[106px] py-[9px] rounded-[8px] font-semibold group-hover:bg-[#FF6E30] tetx-[16px] leading-[24px] ml-[150px] text-[#ffffff8c]">Visit</button>
+                                </div>
+                        </li>
+
+                        <li class="w-[392px] py-[294px] pt-[34px] pb-[40px] px-[33px] rounded-[15px] hover:bg-[#ffffff14] group">
+                            <div class="flex">
+                                <i class="fa-brands fa-sketch  text-[42.67px] mr-[40.67px] text-[#fdaD00]"></i>
+                                <div class="">
+                                <h3 class="font-medium text-[24px] leading-[36px] text-[#ffffffc7]">Sketch</h3>
+                                <p class="font-normal text-[18px] leading-[27px] text-[#ffa5378c]">Trial & Paid</p>
+                            </div>
+                            </div>
+                            <p class="font-normal text-[16px] leading-[30px] mt-[30px] text-[#ffffff8c]">Lorem ipsum dolor sit
+                                amet, consectetur adipiscing elit.</p>
+                                <div class="mt-[30px]">
+                                    <i class="fa-solid fa-heart text-[25.67px] mr-[9px] group-hover:text-[#fd3b41]  text-[#ffffff61]"></i>
+                                    <i class="fa-solid fa-folder text-[25.67px] text-[#ffffff61]"></i>
+                                    <button class="w-[106px] py-[9px] rounded-[8px] group-hover:bg-[#FF6E30] font-semibold tetx-[16px] leading-[24px] ml-[150px] text-[#ffffff8c] ">Visit</button>
+                                </div>
+                        </li>
+
+                        <li class="w-[392px] py-[294px] pt-[34px] pb-[40px] px-[33px] rounded-[15px] hover:bg-[#ffffff14] group">
+                            <div class="flex">
+                                <img class="mr-[40px]" src="./images/visual...-logo.svg" alt="">
+                                <div class="">
+                                <h3 class="font-medium text-[24px] leading-[36px] text-[#ffffffc7]">Visual Studio Code</h3>
+                                <p class="font-normal text-[18px] leading-[27px] text-[#ffa5378c]">Free</p>
+                            </div>
+                            </div>
+                            <p class="font-normal text-[16px] leading-[30px] mt-[30px] text-[#ffffff8c]">Lorem ipsum dolor sit
+                                amet, consectetur adipiscing elit.</p>
+                                <div class="mt-[30px]">
+                                    <i class="fa-solid fa-heart text-[25.67px] mr-[9px] group-hover:text-[#fd3b41]  text-[#ffffff61]"></i>
+                                    <i class="fa-solid fa-folder text-[25.67px] text-[#ffffff61]"></i>
+                                    <button class="w-[106px] py-[9px] rounded-[8px] group-hover:bg-[#FF6E30] font-semibold tetx-[16px] leading-[24px] ml-[150px] text-[#ffffff8c] ">Visit</button>
+                                </div>
+                        </li>
+                    </ul>
+
+                    <ul class="flex  ml-[108px] gap-x-[25px] mt-[100px]">
+                        <li class="w-[392px] py-[294px] pt-[34px] pb-[40px] px-[33px] rounded-[15px] hover:mb-[20px] hover:bg-[#ffffff14] group">
+                            <div class="flex">
+                                <img class="mr-[40px]" src="./images/notion-icon.svg" alt="">
+                                <div class="">
+                                <h3 class="font-medium text-[24px] leading-[36px] text-[#ffffffc7]">Notion</h3>
+                                <p class="font-normal text-[18px] leading-[27px] text-[#ffa5378c]">Free</p>
+                            </div>
+                            </div>
+                            <p class="font-normal text-[16px] leading-[30px] mt-[30px] text-[#ffffff8c]">Lorem ipsum dolor sit
+                                amet, consectetur adipiscing elit.</p>
+                                <div class="mt-[30px]">
+                                    <i class="fa-solid fa-heart text-[25.67px] group-hover:text-[#fd3b41] mr-[9px] text-[#ffffff61]"></i>
+                                    <i class="fa-solid fa-folder text-[25.67px] text-[#ffffff61]"></i>
+                                    <button class="w-[106px] py-[9px] rounded-[8px] font-semibold group-hover:bg-[#FF6E30] tetx-[16px] leading-[24px] ml-[150px] text-[#ffffff8c]">Visit</button>
+                                </div>
+                        </li>
+
+                        <li class="w-[392px] py-[294px] pt-[34px] pb-[40px] px-[33px] rounded-[15px] hover:mb-[20px] hover:bg-[#ffffff14] group">
+                            <div class="flex">
+                                <img class="mr-[40px]" src="./images/slack-icon.svg" alt="">
+                                <div class="">
+                                <h3 class="font-medium text-[24px] leading-[36px] text-[#ffffffc7]">Slack</h3>
+                                <p class="font-normal text-[18px] leading-[27px] text-[#ffa5378c]">Free & Paid</p>
+                            </div>
+                            </div>
+                            <p class="font-normal text-[16px] leading-[30px] mt-[30px] text-[#ffffff8c]">Lorem ipsum dolor sit
+                                amet, consectetur adipiscing elit.</p>
+                                <div class="mt-[30px]">
+                                    <i class="fa-solid fa-heart text-[25.67px] group-hover:text-[#fd3b41] mr-[9px] text-[#ffffff61]"></i>
+                                    <i class="fa-solid fa-folder text-[25.67px] text-[#ffffff61]"></i>
+                                    <button class="w-[106px] py-[9px] rounded-[8px] font-semibold group-hover:bg-[#FF6E30] tetx-[16px] leading-[24px] ml-[150px] text-[#ffffff8c]">Visit</button>
+                                </div>
+                        </li>
+
+                        <li class="w-[392px] py-[294px] pt-[34px] pb-[40px] px-[33px] rounded-[15px] hover:mb-[20px] hover:bg-[#ffffff14] group">
+                            <div class="flex">
+                                <img class="mr-[40px]" src="./images/invision-icon.svg" alt="">
+                                <div class="">
+                                <h3 class="font-medium text-[24px] leading-[36px] text-[#ffffffc7]">Invision</h3>
+                                <p class="font-normal text-[18px] leading-[27px] text-[#ffa5378c]">Free & Paid</p>
+                            </div>
+                            </div>
+                            <p class="font-normal text-[16px] leading-[30px] mt-[30px] text-[#ffffff8c]">Lorem ipsum dolor sit
+                                amet, consectetur adipiscing elit.</p>
+                                <div class="mt-[30px]">
+                                    <i class="fa-solid fa-heart text-[25.67px] group-hover:text-[#fd3b41] mr-[9px] text-[#ffffff61]"></i>
+                                    <i class="fa-solid fa-folder text-[25.67px] text-[#ffffff61]"></i>
+                                    <button class="w-[106px] py-[9px] rounded-[8px] font-semibold group-hover:bg-[#FF6E30] tetx-[16px] leading-[24px] ml-[150px] text-[#ffffff8c]">Visit</button>
+                                </div>
+                        </li>
+                    </ul>
+                </div>
+                <button class="w-[184px] mt-[100px] py-[17px] rounded-[8px] text-[#ff6e30]  border-solid border-[1px] border-[#ffffff1a] block m-auto">Load more</button>
+            </div>
+        </section>
+
+        <!-- <section>
+            <div class="container">
+                <p class="font-medium text-[24px] leading-[36px] text-center text-[#ffffffcc]">Trusted more than 150+ brand</p>
+                <img src="" alt="">
+                <img src="" alt="">
+                <img src="" alt="">
+                <img src="" alt="">
+            </div>
+        </section> -->
+    </main>
+</body>
+
+</html>
